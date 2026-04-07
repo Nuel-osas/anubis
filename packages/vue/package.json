@@ -1,0 +1,31 @@
+{
+  "name": "@iota-wallet-kit/vue",
+  "version": "0.1.0",
+  "description": "Vue composables for IOTA wallet adapter",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "lint": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@iota-wallet-kit/core": ">=0.1.0",
+    "@tanstack/vue-query": ">=5.0.0",
+    "vue": ">=3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/vue-query": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@iota-wallet-kit/core": "workspace:*",
+    "@tanstack/vue-query": "^5.50.0",
+    "vue": "^3.4.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "Apache-2.0"
+}

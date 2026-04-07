@@ -1,0 +1,22 @@
+{
+  "name": "@iota-wallet-kit/vanilla",
+  "version": "0.1.0",
+  "description": "Vanilla JS wrapper for IOTA wallet adapter",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "lint": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@iota-wallet-kit/core": ">=0.1.0"
+  },
+  "devDependencies": {
+    "@iota-wallet-kit/core": "workspace:*",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@iota-wallet-kit/svelte",
+  "version": "0.1.0",
+  "description": "Svelte stores for IOTA wallet adapter",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "lint": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@iota-wallet-kit/core": ">=0.1.0",
+    "@tanstack/svelte-query": ">=5.0.0",
+    "svelte": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@tanstack/svelte-query": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@iota-wallet-kit/core": "workspace:*",
+    "@tanstack/svelte-query": "^5.50.0",
+    "svelte": "^5.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "Apache-2.0"
+}

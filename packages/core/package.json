@@ -1,0 +1,40 @@
+{
+  "name": "@iota-wallet-kit/core",
+  "version": "0.1.0",
+  "description": "Headless, framework-agnostic wallet adapter for IOTA Move",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@iota/iota-sdk": ">=1.0.0",
+    "@iota/wallet-standard": ">=1.0.0",
+    "@wallet-standard/core": ">=1.0.0"
+  },
+  "dependencies": {
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@iota/iota-sdk": "^1.0.0",
+    "@iota/wallet-standard": "^1.0.0",
+    "@wallet-standard/core": "^1.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "iota",
+    "wallet",
+    "adapter",
+    "headless",
+    "framework-agnostic",
+    "move",
+    "web3"
+  ]
+}
